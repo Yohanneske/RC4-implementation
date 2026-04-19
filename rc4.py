@@ -30,6 +30,8 @@ class RC4:
         normalized_key = _to_bytes(key, "key")
         if not normalized_key:
             raise ValueError("Key must not be empty.")
+        if len(normalized_key) > 256:
+            raise ValueError("Key must be at most 256 bytes long.")
         object.__setattr__(self, "key", normalized_key)
 
     def _ksa(self) -> list[int]:

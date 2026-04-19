@@ -35,6 +35,10 @@ class RC4Tests(unittest.TestCase):
         with self.assertRaises(ValueError):
             RC4("")
 
+    def test_key_longer_than_256_bytes_raises(self) -> None:
+        with self.assertRaises(ValueError):
+            RC4(b"a" * 257)
+
     def test_negative_keystream_length_raises(self) -> None:
         with self.assertRaises(ValueError):
             RC4("key").keystream(-1)
