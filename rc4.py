@@ -1,3 +1,15 @@
+""" 
+========== Group Members ==========
+1. Mekrez Demeke		UGR/5376/15
+2. Natnael Mesfin 		UGR/8654/15
+3. Yabqal Brook 		UGR/2822/15
+4. Yohannes Ketema 		UGR/6290/15
+
+Submitted to Instructor Samuel Getechew (Phd)
+Submitted on April  20, 2026
+
+"""
+
 """Educational RC4 stream cipher implementation.
 
 RC4 is no longer considered secure for real-world use, but it remains a

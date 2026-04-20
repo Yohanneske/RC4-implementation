@@ -1,3 +1,14 @@
+""" 
+========== Group Members ==========
+1. Mekrez Demeke		UGR/5376/15
+2. Natnael Mesfin 		UGR/8654/15
+3. Yabqal Brook 		UGR/2822/15
+4. Yohannes Ketema 		UGR/6290/15
+
+Submitted to Instructor Samuel Getechew (Phd)
+Submitted on April  20, 2026
+
+"""
 """Command-line demo for the RC4 educational implementation."""
 
 from __future__ import annotations
